@@ -1,6 +1,6 @@
 cask "unshipped" do
-  version "0.24.3"
-  sha256 "9b748a33eadb51761a63711ab0dc89e4cf2f2963d0056a23fe4749376187264f"
+  version "0.24.4"
+  sha256 "e6324b3ede79a25c7fdbb1777af7612d89961b963f4f24b537c4ce5df14bfbf5"
 
   url "https://github.com/Jonezzyboy/unshipped/releases/download/v#{version}/unshipped_#{version}_arm64.dmg"
   name "Unshipped"
